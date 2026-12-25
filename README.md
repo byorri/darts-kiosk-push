@@ -1,8 +1,8 @@
 # Darts Kiosk – Anmeldeseite für Handy-Nachrichten
 
 Diese kleine Seite läuft auf GitHub Pages unter
-**https://orri58.github.io/darts-kiosk-push/**. Über sie melden sich Handys
-einmal für die Benachrichtigungen vom [Darts Kiosk](https://github.com/orri58/darts-kiosk)
+**https://byorri.github.io/darts-kiosk-push/**. Über sie melden sich Handys
+einmal für die Benachrichtigungen vom [Darts Kiosk](https://github.com/byorri/darts-kiosk)
 an (Verwaltung → Handy-Nachrichten → „Handy hinzufügen“).
 
 Handys erlauben Benachrichtigungen nur von HTTPS-Seiten. Der Kiosk selbst
